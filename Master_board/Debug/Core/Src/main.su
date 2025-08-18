@@ -1,0 +1,7 @@
+../Core/Src/main.c:69:5:main	8	static
+../Core/Src/main.c:136:6:SystemClock_Config	112	static
+../Core/Src/main.c:176:13:MX_GPIO_Init	56	static
+../Core/Src/main.c:218:6:start_record	8	static
+../Core/Src/main.c:222:6:stop_record	8	static
+../Core/Src/main.c:231:6:settings	16	static
+../Core/Src/main.c:247:6:Error_Handler	8	static,ignoring_inline_asm
